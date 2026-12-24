@@ -226,8 +226,8 @@
       from: "09/2023",
       to: "07/2025",
       text: (
-        en: [Security, cryptography, mobile and big data; minor in ICT innovation (ITIL, NIST).],
-        it: [Sicurezza, crittografia, mobile e big data; minor in innovazione ICT (ITIL, NIST).],
+        en: [Mobile and network security, wireless networks, algorithms; minor in ICT innovation (ITIL, NIST).],
+        it: [Sicurezza mobile e di rete, reti wireless, algoritmi; minor in innovazione ICT (ITIL, NIST).],
       ),
     ),
     (
@@ -293,7 +293,7 @@
 #let awards = (
   title: (en: "Awards", it: "Riconoscimenti"),
   items: (
-    (title: "Top 50 STEM", note: (en: "University of Padua, 2024/25", it: "Università di Padova, 2024/25")),
+    (title: (en: "Top 100 STEM, ranked 39th", it: "Top 100 STEM, 39° posto"), note: (en: "University of Padua, 2024/25", it: "Università di Padova, 2024/25")),
     (title: "Accattivante Accessibile 2023", note: (en: "2nd place, web accessibility contest", it: "2° posto, accessibilità web")),
     (hide: true, title: (en: "Merit scholarships", it: "Borse di studio regionali"), note: "2019–2022"),
     (hide: true, title: (en: "Wikipedia contributor", it: "Autore Wikipedia"), note: (en: "IT/EN, since 2018", it: "IT/EN, dal 2018")),
