@@ -30,7 +30,7 @@
     (icon: "mail", text: "rovestigabriel@gmail.com", url: "mailto:rovestigabriel@gmail.com"),
     (icon: "web", text: "gabrielrovesti.github.io", url: "https://gabrielrovesti.github.io"),
     (icon: "github", text: "github.com/gabrielrovesti", url: "https://github.com/gabrielrovesti"),
-    (icon: "linkedin", text: "in/gabriel-rovesti-601404220", url: "https://www.linkedin.com/in/gabriel-rovesti-601404220"),
+    (icon: "linkedin", text: "in/gabriel-rovesti", url: "https://www.linkedin.com/in/gabriel-rovesti"),
   ),
 )
 
