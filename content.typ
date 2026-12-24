@@ -45,8 +45,8 @@
       from: "09/2025",
       bullets: (
         (
-          en: [Lead application management for three core systems (HR, business partners, commissions), built on *Java* and *Spring~Boot~3*, including *DORA* compliance],
-          it: [Referente application management per tre sistemi core (HR, business partner, provvigioni) in *Java* e *Spring~Boot~3*, inclusa la conformità *DORA*],
+          en: [Lead application management for three core systems (HR, insurance policy portal, commissions), built on *Java* and *Spring~Boot~3*, including *DORA* compliance],
+          it: [Referente application management per tre sistemi core (HR, portale polizze assicurative, provvigioni) in *Java* e *Spring~Boot~3*, inclusa la conformità *DORA*],
         ),
         (
           en: [Migrate workloads from Docker Swarm to *Kubernetes*; run *Jenkins* pipelines on *AWS*, tune Oracle queries and fix CVEs],
@@ -104,7 +104,7 @@
     ),
     (
       title: (en: "Seasonal Customer Service Lead", it: "Responsabile stagionale servizio clienti"),
-      org: (en: "Clesp, Padua · led the team, automated routine processes", it: "Clesp, Padova · guida del team, automazione delle procedure"),
+      org: (en: "Clesp, Padua · led the support team, MySQL checks and updates", it: "Clesp, Padova · guida del team di supporto, controlli e aggiornamenti MySQL"),
       from: "07/2020",
       to: "10/2021",
     ),
@@ -187,10 +187,10 @@
   style: "rows",
   items: (
     (
-      label: (en: "Languages", it: "Linguaggi"),
+      label: (en: "Compilers & types", it: "Compilatori e tipi"),
       text: (
-        en: [#repo("TinyML-Interpreter")[ML interpreter] in F#sym.hash, #repo("mini-compiler")[compiler] in C, #repo("mltt-padova")[type theory] in Agda],
-        it: [#repo("TinyML-Interpreter")[Interprete ML] in F#sym.hash, #repo("mini-compiler")[compilatore] in C, #repo("mltt-padova")[teoria dei tipi] in Agda],
+        en: [#repo("TinyML-Interpreter")[ML interpreter] in F\#, #repo("fixpoint")[abstract interpreter] in Python, #repo("mltt-padova")[proofs] in Agda],
+        it: [#repo("TinyML-Interpreter")[Interprete ML] in F\#, #repo("fixpoint")[interprete astratto] in Python, #repo("mltt-padova")[teoremi] in Agda],
       ),
     ),
     (
@@ -267,10 +267,10 @@
 #let certifications = (
   title: (en: "Certifications", it: "Certificazioni"),
   items: (
-    (title: "Claude Code Partner Badge", note: "Anthropic"),
     (title: "Neo4j Certified Professional"),
-    (title: "Introduction to Kubernetes", note: (en: "Linux Foundation course, LFS158", it: "Corso Linux Foundation, LFS158")),
     (title: "MongoDB Java Developer Path"),
+    (title: "Introduction to Kubernetes", note: (en: "Linux Foundation course, LFS158", it: "Corso Linux Foundation, LFS158")),
+    (title: "Claude Code Partner Badge", note: "Anthropic"),
     (title: "Reactive Architecture", note: "Lightbend"),
     (title: "Accessible Technology Design", note: "AccessibleEU"),
     (title: (en: "Also", it: "Inoltre"), note: (
