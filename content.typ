@@ -57,7 +57,7 @@
           it: [Reperibilità L2/L3 e monitoraggio con Grafana, Splunk e IBM Instana],
         ),
         (
-          en: [Design *GenAI* proofs of concept for claims assessment and support, including a user-story tool for Jira and Confluence],
+          en: [Design *GenAI* proofs of concept for claims assessment and support, including a user‑story tool for Jira and Confluence],
           it: [PoC *GenAI* per perizie assicurative e supporto, tra cui uno strumento per user story su Jira e Confluence],
         ),
       ),
@@ -104,27 +104,15 @@
     ),
     (
       title: (en: "Seasonal Customer Service Lead", it: "Responsabile stagionale servizio clienti"),
-      org: (en: "Clesp, Padua", it: "Clesp, Padova"),
+      org: (en: "Clesp, Padua · led the team, automated routine processes", it: "Clesp, Padova · guida del team, automazione delle procedure"),
       from: "07/2020",
       to: "10/2021",
-      bullets: (
-        (
-          en: [Led the customer service team and automated routine processes],
-          it: [Coordinamento del servizio clienti e automazione delle procedure operative],
-        ),
-      ),
     ),
     (
       title: (en: "Private Tutor & IT Consultant", it: "Insegnante privato e consulente IT"),
-      org: "Freelance",
+      org: (en: "Freelance · computer science and maths, technical advice to startups", it: "Freelance · informatica e matematica, consulenza tecnica a startup"),
       from: "02/2016",
       to: "02/2026",
-      bullets: (
-        (
-          en: [Taught computer science and maths for ten years; advised startups],
-          it: [Dieci anni di lezioni di informatica e matematica; consulenza tecnica a startup],
-        ),
-      ),
     ),
   ),
 )
@@ -191,6 +179,44 @@
   ),
 )
 
+// Shows range: one line per field, each backed by something people can open.
+#let repo(name, body) = link("https://github.com/gabrielrovesti/" + name, body)
+
+#let explorations = (
+  title: (en: "Beyond the day job", it: "Oltre il lavoro"),
+  style: "rows",
+  items: (
+    (
+      label: (en: "Languages", it: "Linguaggi"),
+      text: (
+        en: [#repo("TinyML-Interpreter")[ML interpreter] in F#sym.hash, #repo("mini-compiler")[compiler] in C, #repo("mltt-padova")[type theory] in Agda],
+        it: [#repo("TinyML-Interpreter")[Interprete ML] in F#sym.hash, #repo("mini-compiler")[compilatore] in C, #repo("mltt-padova")[teoria dei tipi] in Agda],
+      ),
+    ),
+    (
+      label: (en: "Security", it: "Sicurezza"),
+      text: (
+        en: [Attack and defence on #repo("weepingcan")[CAN bus], #repo("modpwn")[Modbus] attack simulation],
+        it: [Attacco e difesa su #repo("weepingcan")[CAN bus], simulazione di attacchi #repo("modpwn")[Modbus]],
+      ),
+    ),
+    (
+      label: (en: "Data & IoT", it: "Dati e IoT"),
+      text: (
+        en: [#repo("PredictSense")[Anomaly detection] with TensorFlow, #repo("mini_astarte")[IoT platform] in Elixir],
+        it: [#repo("PredictSense")[Anomaly detection] con TensorFlow, #repo("mini_astarte")[piattaforma IoT] in Elixir],
+      ),
+    ),
+    (
+      label: "Mobile",
+      text: (
+        en: [#repo("FlutterRustImageFX")[Image filters] in Flutter, with Rust compiled to WebAssembly],
+        it: [#repo("FlutterRustImageFX")[Filtri immagine] in Flutter, con Rust compilato in WebAssembly],
+      ),
+    ),
+  ),
+)
+
 #let education = (
   title: (en: "Education", it: "Formazione"),
   items: (
@@ -200,8 +226,8 @@
       from: "09/2023",
       to: "07/2025",
       text: (
-        en: [Internet, mobile and security track; minor in ICT innovation.],
-        it: [Percorso Internet, mobile e sicurezza; minor in innovazione ICT.],
+        en: [Security, cryptography, mobile and big data; minor in ICT innovation (ITIL, NIST).],
+        it: [Sicurezza, crittografia, mobile e big data; minor in innovazione ICT (ITIL, NIST).],
       ),
     ),
     (
@@ -229,12 +255,12 @@
 #let skills = (
   title: (en: "Skills", it: "Competenze"),
   items: (
-    (label: (en: "Languages", it: "Linguaggi"), tags: ("Java", "Python", "TypeScript", "SQL", "C/C++")),
+    (label: (en: "Languages", it: "Linguaggi"), tags: ("Java", "Python", "TypeScript", "SQL")),
     (label: (en: "Backend & data", it: "Backend e dati"), tags: ("Spring Boot", "FastAPI", "Oracle", "PostgreSQL", "MongoDB", "Neo4j")),
     (label: (en: "Cloud & observability", it: "Cloud e osservabilità"), tags: ("Kubernetes", "Docker", "AWS", "Jenkins", "Grafana", "Splunk")),
-    (label: "Frontend & mobile", tags: ("Angular", "React", "React Native", "Flutter")),
+    (label: "Frontend & mobile", tags: ("Angular", "React", "React Native")),
     (label: (en: "AI & accessibility", it: "AI e accessibilità"), tags: (en: ("MCP", "AI agents", "Claude Code", "WCAG 2.2"), it: ("MCP", "Agenti AI", "Claude Code", "WCAG 2.2"))),
-    (hide: true, label: (en: "Also used", it: "Usati anche"), tags: (".NET", "GCP", "Redis", "Datadog", "GitHub Copilot", "ARIA", "Section 508", "Kotlin", "Go", "Rust", "C#", "F#", "Elixir", "Solidity")),
+    (title: (en: "Also used", it: "Usati anche"), note: "C/C++, Go, Rust, Kotlin, C#, .NET, F#, Elixir, Solidity, Flutter, GCP, Redis, Datadog"),
   ),
 )
 
@@ -242,15 +268,15 @@
   title: (en: "Certifications", it: "Certificazioni"),
   items: (
     (title: "Claude Code Partner Badge", note: "Anthropic"),
-    (title: "Neo4j Certified Professional", note: "Neo4j"),
+    (title: "Neo4j Certified Professional"),
     (title: "Introduction to Kubernetes", note: (en: "Linux Foundation course, LFS158", it: "Corso Linux Foundation, LFS158")),
-    (title: "MongoDB Java Developer Path", note: "MongoDB"),
+    (title: "MongoDB Java Developer Path"),
     (title: "Reactive Architecture", note: "Lightbend"),
     (title: "Accessible Technology Design", note: "AccessibleEU"),
-    (hide: true, title: "MCP Intro and Advanced", note: "Anthropic"),
-    (hide: true, title: "Kubernetes Fundamentals", note: "Datadog"),
-    (hide: true, title: "NSE 1 and 2", note: "Fortinet"),
-    (hide: true, title: "Networking, Ethical Hacking", note: "Cisco"),
+    (title: (en: "Also", it: "Inoltre"), note: (
+      en: "MCP (Anthropic), Kubernetes (Datadog), NSE 1 and 2 (Fortinet), networking and ethical hacking (Cisco)",
+      it: "MCP (Anthropic), Kubernetes (Datadog), NSE 1 e 2 (Fortinet), reti ed ethical hacking (Cisco)",
+    )),
   ),
 )
 
@@ -260,8 +286,7 @@
     (left: (en: "Italian", it: "Italiano"), right: (en: "Native", it: "Madrelingua")),
     (left: (en: "English", it: "Inglese"), right: "C1 (IELTS 7.5)"),
     (left: (en: "French", it: "Francese"), right: "B1"),
-    (left: (en: "Spanish", it: "Spagnolo"), right: "A2"),
-    (left: (en: "German", it: "Tedesco"), right: "A2 (Berlitz)"),
+    (left: (en: "Spanish, German", it: "Spagnolo, tedesco"), right: "A2"),
   ),
 )
 
@@ -277,5 +302,5 @@
 
 // ═══════════════ WHAT GOES WHERE, AND IN WHICH ORDER ═════════
 
-#let main = (experience, projects, education)
+#let main = (experience, projects, explorations, education)
 #let sidebar = (skills, certifications, languages, awards)

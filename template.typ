@@ -150,6 +150,17 @@
   })
 )
 
+// One line per topic: a bold label, then text. Links are coloured.
+#let rows(items, lang, u, air) = {
+  show link: set text(fill: theme.accent)
+  grid(
+    columns: (auto, 1fr),
+    column-gutter: 1.2 * u,
+    row-gutter: 0.8 * u,
+    ..items.map(r => (strong(tr(r.label, lang)), tr(r.text, lang))).flatten()
+  )
+}
+
 // Sidebar items, told apart by the fields they have:
 //   icon, text      contact line            label, tags    group of skills
 //   title, note     bold line, note below   left, right    two aligned columns
@@ -178,8 +189,9 @@
   else { tr(item, lang) }
 }
 
-#let item-gap(item) = {
-  if type(item) != dictionary { 0.75 }
+#let item-gap(item, previous) = {
+  if type(previous) == dictionary and "tags" in previous { 1.05 }
+  else if type(item) != dictionary { 0.75 }
   else if "tags" in item { 1.05 }
   else if "left" in item { 0.62 }
   else { 0.75 }
@@ -187,16 +199,21 @@
 
 #let sidebar-section(s, lang, u, air) = {
   heading(level: 1, tr(s.title, lang))
-  for (i, item) in visible(s.items).enumerate() {
-    stacked(if i == 0 { 0.85 * u } else { item-gap(item) * u + air }, sidebar-item(item, lang, u))
+  let items = visible(s.items)
+  for (i, item) in items.enumerate() {
+    stacked(if i == 0 { 0.85 * u } else { item-gap(item, items.at(i - 1)) * u + air }, sidebar-item(item, lang, u))
   }
 }
 
 #let main-section(s, lang, u, air) = {
   heading(level: 1, tr(s.title, lang))
   let items = visible(s.items)
-  let draw = if s.at("style", default: "timeline") == "cards" { cards } else { timeline }
-  stacked(0.95 * u, draw(items, lang, u, air))
+  let styles = (timeline: timeline, cards: cards, rows: rows)
+  let style = s.at("style", default: "timeline")
+  if style not in styles {
+    panic("Unknown style '" + style + "'. Available: " + styles.keys().join(", "))
+  }
+  stacked(0.95 * u, styles.at(style)(items, lang, u, air))
 }
 
 // A column: sections one after the other.
@@ -214,7 +231,8 @@
 }
 #let main-rows(s) = {
   let n = visible(s.items).len()
-  if s.at("style", default: "timeline") == "cards" { calc.ceil(n / 2) } else { n }
+  let style = s.at("style", default: "timeline")
+  if style == "cards" { calc.ceil(n / 2) } else if style == "rows" { 1 } else { n }
 }
 #let sidebar-rows(s) = visible(s.items).len()
 

@@ -75,7 +75,8 @@ A job looks like this:
 | Hide something but keep it | Add `hide: true` to the item |
 | Reorder jobs, projects or skills | Move the block |
 | Reorder or remove sections | Edit `main` and `sidebar` at the end of `content.typ` |
-| Show a section as cards, two per row | Add `style: "cards"` to it |
+| Show a section as cards, two per row | Add `style: "cards"` to it; items need `title`, `tech`, `text` |
+| Show a section as short labelled lines | Add `style: "rows"` to it; items need `label`, `text` |
 | Translate a text | Write `(en: [Hello], it: [Ciao])` instead of `[Hello]` |
 | Add a language | Copy `main_en.typ`, change `lang`, and add the word for "Present" in `template.typ` |
 
