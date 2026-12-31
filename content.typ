@@ -49,8 +49,8 @@
           it: [Referente application management per tre sistemi core; seguo da solo il sistema HR, dal back end al front end, ticket compresi],
         ),
         (
-          en: [Migrated code from *Java 8* to *17 and 21*; started on Spring~Boot~2, with knowledge up to *Spring~Boot~4*],
-          it: [Ho migrato codice da *Java 8* a *17 e 21*; partito da Spring~Boot~2, arrivo fino a *Spring~Boot~4*],
+          en: [Migrated code from *Java 8* to *17 and 21*; know Spring~Boot from version 2 to *4*],
+          it: [Ho migrato codice da *Java 8* a *17 e 21*; conosco Spring~Boot dalla versione 2 alla *4*],
         ),
         (
           en: [Moved an insurance portal to *Kubernetes* on my own, with its proxies and DNS],
@@ -199,6 +199,13 @@
   style: "rows",
   items: (
     (
+      label: (en: "Early on AI", it: "AI, da subito"),
+      text: (
+        en: [Using ChatGPT since its launch and Claude since version 3, in 2024],
+        it: [Uso ChatGPT dal lancio e Claude dalla versione 3, nel 2024],
+      ),
+    ),
+    (
       label: (en: "Compilers & types", it: "Compilatori e tipi"),
       text: (
         en: [#repo("TinyML-Interpreter")[ML interpreter] in F\#, #repo("fixpoint")[abstract interpreter] in Python, #repo("mltt-padova")[proofs] in Agda],
@@ -285,10 +292,7 @@
     (title: "Neo4j Certified Professional"),
     (title: "MongoDB Java Developer Path"),
     (title: "Introduction to Kubernetes", note: (en: "Linux Foundation course, LFS158", it: "Corso Linux Foundation, LFS158")),
-    (title: (en: "Also", it: "Inoltre"), note: (
-      en: "Claude Code Partner Badge and MCP (Anthropic), LangChain and LangGraph, Reactive Architecture (Lightbend), Kubernetes (Datadog), NSE 1 and 2 (Fortinet), networking and ethical hacking (Cisco)",
-      it: "Claude Code Partner Badge e MCP (Anthropic), LangChain e LangGraph, Reactive Architecture (Lightbend), Kubernetes (Datadog), NSE 1 e 2 (Fortinet), reti ed ethical hacking (Cisco)",
-    )),
+    (label: (en: "Badges and courses", it: "Badge e corsi"), tags: ("Claude Code Partner", "MCP", "LangChain", "LangGraph", "Reactive Architecture", "Datadog Kubernetes", "Fortinet NSE 1–2", "Cisco Ethical Hacker")),
   ),
 )
 
