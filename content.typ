@@ -12,12 +12,12 @@
 #let person = (
   name: "Gabriel Rovesti",
   headline: (
-    en: "Backend & Cloud Engineer · Java, Spring Boot, Kubernetes",
-    it: "Backend & Cloud Engineer · Java, Spring Boot, Kubernetes",
+    en: "Backend & Cloud Engineer · Java, Spring Boot, AI, Kubernetes",
+    it: "Backend & Cloud Engineer · Java, Spring Boot, AI, Kubernetes",
   ),
   summary: (
-    en: [I look after business systems for a major insurance group from end to end: back end, front end, infrastructure, support and documentation. I also bring years of teaching and accessibility work.],
-    it: [Seguo sistemi aziendali per un grande gruppo assicurativo dall'inizio alla fine: back end, front end, infrastruttura, supporto e documentazione. Porto con me anni di insegnamento e attenzione al software accessibile.],
+    en: [I work across the whole stack and go deepest in Java, Spring Boot and AI. I look after systems for a major insurance group, from code to infrastructure and support, and bring years of teaching and accessibility work.],
+    it: [Lavoro su tutto lo stack e vado più a fondo in Java, Spring Boot e AI. Seguo sistemi per un grande gruppo assicurativo, dal codice a infrastruttura e supporto. Porto con me anni di insegnamento e attenzione all'accessibilità.],
   ),
 )
 
@@ -45,12 +45,16 @@
       from: "09/2025",
       bullets: (
         (
-          en: [Lead application management for three core systems in *Java* and *Spring~Boot~3*; handle the HR system on my own, from back end to front end and tickets],
-          it: [Referente application management per tre sistemi core in *Java* e *Spring~Boot~3*; seguo da solo il sistema HR, dal back end al front end, ticket compresi],
+          en: [Lead application management for three core systems; handle the HR system on my own, from back end to front end and tickets],
+          it: [Referente application management per tre sistemi core; seguo da solo il sistema HR, dal back end al front end, ticket compresi],
         ),
         (
-          en: [Moved an insurance portal from Docker Swarm to *Kubernetes* on my own, including proxies and DNS],
-          it: [Ho migrato da solo un portale assicurativo da Docker Swarm a *Kubernetes*, proxy e DNS compresi],
+          en: [Migrated code from *Java 8* to *17 and 21*; started on Spring~Boot~2, with knowledge up to *Spring~Boot~4*],
+          it: [Ho migrato codice da *Java 8* a *17 e 21*; partito da Spring~Boot~2, arrivo fino a *Spring~Boot~4*],
+        ),
+        (
+          en: [Moved an insurance portal to *Kubernetes* on my own, with its proxies and DNS],
+          it: [Ho migrato da solo un portale assicurativo a *Kubernetes*, proxy e DNS compresi],
         ),
         (
           en: [On my own initiative, wrote the full documentation for these systems and built *AI agents* that help maintain them],
@@ -234,7 +238,7 @@
       from: "09/2023",
       to: "07/2025",
       text: (
-        en: [Mobile and network security, wireless networks, algorithms; minor in ICT innovation (ITIL, NIST).],
+        en: [Mobile and network security, wireless networks, algorithms; ICT innovation minor.],
         it: [Sicurezza mobile e di rete, reti wireless, algoritmi; minor in innovazione ICT (ITIL, NIST).],
       ),
     ),
@@ -263,8 +267,8 @@
 #let skills = (
   title: (en: "Skills", it: "Competenze"),
   items: (
-    (label: (en: "Languages", it: "Linguaggi"), tags: ("Java", "Python", "TypeScript", "SQL")),
-    (label: (en: "Backend & data", it: "Backend e dati"), tags: ("Spring Boot", "FastAPI", "Oracle", "PostgreSQL", "MongoDB", "Neo4j")),
+    (label: (en: "Languages", it: "Linguaggi"), tags: ("Java 8–21", "Python", "TypeScript", "SQL")),
+    (label: (en: "Backend & data", it: "Backend e dati"), tags: ("Spring Boot 2–4", "FastAPI", "Oracle", "PostgreSQL", "MongoDB", "Neo4j")),
     (label: (en: "Cloud & observability", it: "Cloud e osservabilità"), tags: ("Kubernetes", "Docker", "AWS", "Jenkins", "Grafana", "Splunk")),
     (label: "Frontend & mobile", tags: ("Angular", "React", "React Native")),
     (label: (en: "AI & accessibility", it: "AI e accessibilità"), tags: (en: ("MCP", "AI agents", "Claude Code", "WCAG 2.2"), it: ("MCP", "Agenti AI", "Claude Code", "WCAG 2.2"))),
