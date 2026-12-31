@@ -211,8 +211,8 @@
     (
       label: (en: "AI, early on", it: "AI, da subito"),
       text: (
-        en: [ChatGPT since launch, Claude since version 3 (2024), in many of my projects],
-        it: [ChatGPT dal lancio, Claude dalla versione 3 (2024), anche nei miei progetti],
+        en: [ChatGPT since launch, Claude since version 3 (2024), also in my projects],
+        it: [ChatGPT dal lancio, Claude dalla versione 3 (2024), anche nei progetti],
       ),
     ),
     (
