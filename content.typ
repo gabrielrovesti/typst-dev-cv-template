@@ -45,12 +45,12 @@
       from: "09/2025",
       bullets: (
         (
-          en: [Lead application management for three core systems; handle the HR system on my own, from back end to front end and tickets],
-          it: [Referente application management per tre sistemi core; seguo da solo il sistema HR, dal back end al front end, ticket compresi],
+          en: [Lead three core systems (HR, insurance policies, commissions) through their *whole lifecycle*; HR entirely on my own, from back end to front end and tickets],
+          it: [Referente di tre sistemi core (HR, polizze, provvigioni) in tutto il *ciclo di vita*; HR interamente da solo, dal back end al front end, ticket compresi],
         ),
         (
-          en: [Migrated code from *Java 8* to *17 and 21*; know Spring~Boot from version 2 to *4*],
-          it: [Ho migrato codice da *Java 8* a *17 e 21*; conosco Spring~Boot dalla versione 2 alla *4*],
+          en: [Migrated code from *Java 8* to *17 and 21*; work with Spring~Boot from version 2 to *4*],
+          it: [Ho migrato codice da *Java 8* a *17 e 21*; lavoro con Spring~Boot dalla versione 2 alla *4*],
         ),
         (
           en: [Moved an insurance portal to *Kubernetes* on my own, with its proxies and DNS],
@@ -61,12 +61,16 @@
           it: [Di mia iniziativa, ho scritto tutta la documentazione di questi sistemi e creato *agenti AI* che aiutano a mantenerli],
         ),
         (
-          en: [Extend the commissions system; Jenkins on AWS, Oracle tuning, CVE fixes and *DORA*],
-          it: [Sviluppo le provvigioni; Jenkins su AWS, tuning Oracle, correzione CVE, *DORA*],
+          en: [Assess new technologies and study migrations, including between CMSs],
+          it: [Valuto nuove tecnologie e studio migrazioni, anche tra CMS diversi],
         ),
         (
-          en: [Provide L2/L3 on-call support; build *GenAI* prototypes for claims assessment and Jira],
-          it: [Reperibilità L2/L3; prototipi *GenAI* per perizie assicurative e Jira],
+          en: [Write *Jenkins* pipelines in Groovy; handle CVEs, *OAuth*, Oracle tuning and DORA],
+          it: [Pipeline *Jenkins* in Groovy; gestione di CVE, *OAuth*, tuning Oracle e DORA],
+        ),
+        (
+          en: [Manage incidents and L2/L3 on-call; build *GenAI* prototypes for claims and Jira],
+          it: [Gestione incident e reperibilità L2/L3; prototipi *GenAI* per perizie e Jira],
         ),
       ),
     ),
@@ -259,7 +263,7 @@
 #let skills = (
   title: (en: "Tech and theory", it: "Tecnologie e teoria"),
   items: (
-    (label: (en: "At work", it: "Al lavoro"), tags: ("Java 8–21", "Spring Boot 2–4", "Angular", "Oracle SQL", "Kubernetes", "Docker", "Jenkins", "AWS", "Grafana", "Splunk", "Instana")),
+    (label: (en: "At work", it: "Al lavoro"), tags: ("Java 8–21", "Spring Boot 2–4", "Angular", "Oracle SQL", "Kubernetes", "Docker", "Jenkins", "Groovy", "OAuth", "AWS", "Grafana", "Splunk", "Instana")),
     (label: (en: "AI", it: "AI"), tags: (en: ("AI agents", "MCP", "LangGraph", "Claude Code"), it: ("Agenti AI", "MCP", "LangGraph", "Claude Code"))),
     (label: (en: "Projects and study", it: "Progetti e studio"), tags: ("Python", "TypeScript", "React Native", "FastAPI", "PostgreSQL", "MongoDB", "Neo4j", "Solidity")),
     (label: (en: "Theory", it: "Teoria"), tags: (en: ("Computability", "Automata", "Type theory", "Model checking"), it: ("Computabilità", "Automi", "Teoria dei tipi", "Model checking"))),
