@@ -16,8 +16,8 @@
     it: "Backend & Cloud Engineer · Java, Spring Boot, Kubernetes",
   ),
   summary: (
-    en: [I run Java and Spring Boot microservices for a major insurance group, from Kubernetes migration to production support. I also bring years of teaching and accessibility work.],
-    it: [Gestisco microservizi Java e Spring Boot per un grande gruppo assicurativo, dalla migrazione a Kubernetes al supporto in produzione. Porto con me anni di insegnamento e attenzione al software accessibile.],
+    en: [I look after business systems for a major insurance group from end to end: back end, front end, infrastructure, support and documentation. I also bring years of teaching and accessibility work.],
+    it: [Seguo sistemi aziendali per un grande gruppo assicurativo dall'inizio alla fine: back end, front end, infrastruttura, supporto e documentazione. Porto con me anni di insegnamento e attenzione al software accessibile.],
   ),
 )
 
@@ -45,20 +45,28 @@
       from: "09/2025",
       bullets: (
         (
-          en: [Lead application management for three core systems (HR, insurance policy portal, commissions), built on *Java* and *Spring~Boot~3*, including *DORA* compliance],
-          it: [Referente application management per tre sistemi core (HR, portale polizze assicurative, provvigioni) in *Java* e *Spring~Boot~3*, inclusa la conformità *DORA*],
+          en: [Lead application management for three core systems in *Java* and *Spring~Boot~3*; handle the HR system on my own, from back end to front end and tickets],
+          it: [Referente application management per tre sistemi core in *Java* e *Spring~Boot~3*; seguo da solo il sistema HR, dal back end al front end, ticket compresi],
         ),
         (
-          en: [Migrate workloads from Docker Swarm to *Kubernetes*; run *Jenkins* pipelines on *AWS*, tune Oracle queries and fix CVEs],
-          it: [Migrazione da Docker Swarm a *Kubernetes*; pipeline *Jenkins* su *AWS*, tuning di query Oracle e remediation CVE],
+          en: [Moved an insurance portal from Docker Swarm to *Kubernetes* on my own, including proxies and DNS],
+          it: [Ho migrato da solo un portale assicurativo da Docker Swarm a *Kubernetes*, proxy e DNS compresi],
+        ),
+        (
+          en: [On my own initiative, wrote the full documentation for these systems and built *AI agents* that help maintain them],
+          it: [Di mia iniziativa, ho scritto tutta la documentazione di questi sistemi e creato *agenti AI* che aiutano a mantenerli],
+        ),
+        (
+          en: [Develop new features for the commissions system; run *Jenkins* pipelines on *AWS*, tune Oracle queries, fix CVEs and work on *DORA* compliance],
+          it: [Sviluppo nuove funzionalità per le provvigioni; pipeline *Jenkins* su *AWS*, tuning di query Oracle, remediation CVE e conformità *DORA*],
         ),
         (
           en: [Provide L2/L3 on-call support with Grafana, Splunk and IBM Instana],
           it: [Reperibilità L2/L3 e monitoraggio con Grafana, Splunk e IBM Instana],
         ),
         (
-          en: [Design *GenAI* proofs of concept for claims assessment and support, including a user‑story tool for Jira and Confluence],
-          it: [PoC *GenAI* per perizie assicurative e supporto, tra cui uno strumento per user story su Jira e Confluence],
+          en: [Design *GenAI* prototypes for claims assessment, Jira and Confluence],
+          it: [Prototipi *GenAI* per perizie assicurative, Jira e Confluence],
         ),
       ),
     ),
@@ -267,15 +275,15 @@
 #let certifications = (
   title: (en: "Certifications", it: "Certificazioni"),
   items: (
+    (title: "Claude Certified Developer, Professional", note: "Anthropic"),
+    (title: "Trusted Tester, Section 508", note: (en: "US Homeland Security, certificate due January 2027", it: "US Homeland Security, certificato in arrivo a gennaio 2027")),
+    (title: "Accessible Technology Design", note: "AccessibleEU"),
     (title: "Neo4j Certified Professional"),
     (title: "MongoDB Java Developer Path"),
     (title: "Introduction to Kubernetes", note: (en: "Linux Foundation course, LFS158", it: "Corso Linux Foundation, LFS158")),
-    (title: "Claude Code Partner Badge", note: "Anthropic"),
-    (title: "Reactive Architecture", note: "Lightbend"),
-    (title: "Accessible Technology Design", note: "AccessibleEU"),
     (title: (en: "Also", it: "Inoltre"), note: (
-      en: "MCP (Anthropic), Kubernetes (Datadog), NSE 1 and 2 (Fortinet), networking and ethical hacking (Cisco)",
-      it: "MCP (Anthropic), Kubernetes (Datadog), NSE 1 e 2 (Fortinet), reti ed ethical hacking (Cisco)",
+      en: "Claude Code Partner Badge and MCP (Anthropic), LangChain and LangGraph, Reactive Architecture (Lightbend), Kubernetes (Datadog), NSE 1 and 2 (Fortinet), networking and ethical hacking (Cisco)",
+      it: "Claude Code Partner Badge e MCP (Anthropic), LangChain e LangGraph, Reactive Architecture (Lightbend), Kubernetes (Datadog), NSE 1 e 2 (Fortinet), reti ed ethical hacking (Cisco)",
     )),
   ),
 )
