@@ -16,8 +16,8 @@
     it: "Backend & Cloud Engineer · Java, Spring Boot, AI, Kubernetes",
   ),
   summary: (
-    en: [I work across the whole stack and go deepest in Java, Spring Boot and AI. I look after systems for a major insurance group, from code to infrastructure and support, and bring years of teaching and accessibility work.],
-    it: [Lavoro su tutto lo stack e vado più a fondo in Java, Spring Boot e AI. Seguo sistemi per un grande gruppo assicurativo, dal codice a infrastruttura e supporto. Porto con me anni di insegnamento e attenzione all'accessibilità.],
+    en: [I build software, teach it and study the theory behind it. At work I lead three systems for a major insurance group, from code to Kubernetes. I taught computer science for ten years, from middle school to a master's course in computability, and set up screen readers and braille displays for blind students.],
+    it: [Sviluppo software, lo insegno e ne studio la teoria. Al lavoro sono referente di tre sistemi per un grande gruppo assicurativo, dal codice a Kubernetes. Ho insegnato informatica per dieci anni, dalle medie a un corso magistrale di computabilità, e configurato screen reader e barre braille per studenti non vedenti.],
   ),
 )
 
@@ -61,16 +61,12 @@
           it: [Di mia iniziativa, ho scritto tutta la documentazione di questi sistemi e creato *agenti AI* che aiutano a mantenerli],
         ),
         (
-          en: [Develop new features for the commissions system; run *Jenkins* pipelines on *AWS*, tune Oracle queries, fix CVEs and work on *DORA* compliance],
-          it: [Sviluppo nuove funzionalità per le provvigioni; pipeline *Jenkins* su *AWS*, tuning di query Oracle, remediation CVE e conformità *DORA*],
+          en: [Extend the commissions system; Jenkins on AWS, Oracle tuning, CVE fixes and *DORA*],
+          it: [Sviluppo le provvigioni; Jenkins su AWS, tuning Oracle, correzione CVE, *DORA*],
         ),
         (
-          en: [Provide L2/L3 on-call support with Grafana, Splunk and IBM Instana],
-          it: [Reperibilità L2/L3 e monitoraggio con Grafana, Splunk e IBM Instana],
-        ),
-        (
-          en: [Design *GenAI* prototypes for claims assessment, Jira and Confluence],
-          it: [Prototipi *GenAI* per perizie assicurative, Jira e Confluence],
+          en: [Provide L2/L3 on-call support; build *GenAI* prototypes for claims assessment and Jira],
+          it: [Reperibilità L2/L3; prototipi *GenAI* per perizie assicurative e Jira],
         ),
       ),
     ),
@@ -93,12 +89,12 @@
       to: "09/2025",
       bullets: (
         (
-          en: [Coordinated *15+ tutors*; taught Formal Languages, OOP and Computability],
-          it: [Coordinamento di *15+ tutor*; lezioni di Automi, OOP e Computability],
+          en: [Taught *Computability* (M.Sc.), Formal Languages and OOP; coordinated *15+ tutors*],
+          it: [Tutorati di *Computability* (magistrale), Automi e OOP; coordinamento di *15+ tutor*],
         ),
         (
-          en: [Supported students with disabilities for *350+ hours*; ran seminars],
-          it: [*350+ ore* di supporto a studenti con disabilità e DSA; seminari],
+          en: [Supported students with disabilities for *350+ hours*; advised on accessible exams],
+          it: [*350+ ore* di supporto a studenti con disabilità e DSA; consulenza su esami accessibili],
         ),
       ),
     ),
@@ -109,8 +105,8 @@
       to: "06/2023",
       bullets: (
         (
-          en: [Built an Ethereum identity DApp with W3C DIDs and zero-knowledge proofs],
-          it: [DApp Ethereum per l'identità digitale con W3C DID e zero-knowledge proof],
+          en: [B.Sc. thesis: Ethereum identity DApp with W3C DIDs and zero-knowledge proofs],
+          it: [Tesi triennale: DApp Ethereum per l'identità digitale con W3C DID e zero-knowledge],
         ),
       ),
     ),
@@ -195,42 +191,35 @@
 #let repo(name, body) = link("https://github.com/gabrielrovesti/" + name, body)
 
 #let explorations = (
-  title: (en: "Beyond the day job", it: "Oltre il lavoro"),
+  title: (en: "Theory, experiments and sharing", it: "Teoria, esperimenti e condivisione"),
   style: "rows",
   items: (
     (
-      label: (en: "Early on AI", it: "AI, da subito"),
+      label: (en: "Pure theory", it: "Teoria pura"),
       text: (
-        en: [Using ChatGPT since its launch and Claude since version 3, in 2024],
-        it: [Uso ChatGPT dal lancio e Claude dalla versione 3, nel 2024],
+        en: [#repo("mltt-padova")[Type theory] in Agda, #repo("fixpoint")[abstract interpreter] in Python, #repo("TinyML-Interpreter")[ML interpreter] in F\#],
+        it: [#repo("mltt-padova")[Teoria dei tipi] in Agda, #repo("fixpoint")[interprete astratto] in Python, #repo("TinyML-Interpreter")[interprete ML] in F\#],
       ),
     ),
     (
-      label: (en: "Compilers & types", it: "Compilatori e tipi"),
+      label: (en: "Security & IoT", it: "Sicurezza e IoT"),
       text: (
-        en: [#repo("TinyML-Interpreter")[ML interpreter] in F\#, #repo("fixpoint")[abstract interpreter] in Python, #repo("mltt-padova")[proofs] in Agda],
-        it: [#repo("TinyML-Interpreter")[Interprete ML] in F\#, #repo("fixpoint")[interprete astratto] in Python, #repo("mltt-padova")[teoremi] in Agda],
+        en: [Attack and defence on #repo("weepingcan")[CAN bus], #repo("modpwn")[Modbus] attacks, #repo("mini_astarte")[IoT platform] in Elixir],
+        it: [Attacco e difesa su #repo("weepingcan")[CAN bus], attacchi #repo("modpwn")[Modbus], #repo("mini_astarte")[piattaforma IoT] in Elixir],
       ),
     ),
     (
-      label: (en: "Security", it: "Sicurezza"),
+      label: (en: "AI, early on", it: "AI, da subito"),
       text: (
-        en: [Attack and defence on #repo("weepingcan")[CAN bus], #repo("modpwn")[Modbus] attack simulation],
-        it: [Attacco e difesa su #repo("weepingcan")[CAN bus], simulazione di attacchi #repo("modpwn")[Modbus]],
+        en: [ChatGPT since launch, Claude since version 3 (2024), in many of my projects],
+        it: [ChatGPT dal lancio, Claude dalla versione 3 (2024), anche nei miei progetti],
       ),
     ),
     (
-      label: (en: "Data & IoT", it: "Dati e IoT"),
+      label: (en: "Open notes", it: "Appunti aperti"),
       text: (
-        en: [#repo("PredictSense")[Anomaly detection] with TensorFlow, #repo("mini_astarte")[IoT platform] in Elixir],
-        it: [#repo("PredictSense")[Anomaly detection] con TensorFlow, #repo("mini_astarte")[piattaforma IoT] in Elixir],
-      ),
-    ),
-    (
-      label: "Mobile",
-      text: (
-        en: [#repo("FlutterRustImageFX")[Image filters] in Flutter, with Rust compiled to WebAssembly],
-        it: [#repo("FlutterRustImageFX")[Filtri immagine] in Flutter, con Rust compilato in WebAssembly],
+        en: [#link("https://gabrielrovesti.github.io/notes.html")[7,310 pages] from both my degrees, free for every student],
+        it: [#link("https://gabrielrovesti.github.io/notes.html")[7.310 pagine] dalle mie due lauree, gratis per tutti gli studenti],
       ),
     ),
   ),
@@ -245,8 +234,8 @@
       from: "09/2023",
       to: "07/2025",
       text: (
-        en: [Mobile and network security, wireless networks, algorithms; ICT innovation minor.],
-        it: [Sicurezza mobile e di rete, reti wireless, algoritmi; minor in innovazione ICT (ITIL, NIST).],
+        en: [12 of 13 exams in the first year. Network security, algorithms, ICT innovation minor.],
+        it: [12 esami su 13 nel primo anno. Sicurezza di rete, algoritmi, minor in innovazione ICT.],
       ),
     ),
     (
@@ -254,10 +243,6 @@
       org: (en: "University of Padua", it: "Università degli Studi di Padova"),
       from: "09/2020",
       to: "07/2023",
-      text: (
-        en: [Thesis: VerifiedMovies, blockchain-based security and authentication.],
-        it: [Tesi: VerifiedMovies, sicurezza e autenticazione mediante blockchain.],
-      ),
     ),
     (
       hide: true,
@@ -272,14 +257,14 @@
 // ═══════════════════════════ SIDEBAR ═════════════════════════
 
 #let skills = (
-  title: (en: "Skills", it: "Competenze"),
+  title: (en: "Tech and theory", it: "Tecnologie e teoria"),
   items: (
-    (label: (en: "Languages", it: "Linguaggi"), tags: ("Java 8–21", "Python", "TypeScript", "SQL")),
-    (label: (en: "Backend & data", it: "Backend e dati"), tags: ("Spring Boot 2–4", "FastAPI", "Oracle", "PostgreSQL", "MongoDB", "Neo4j")),
-    (label: (en: "Cloud & observability", it: "Cloud e osservabilità"), tags: ("Kubernetes", "Docker", "AWS", "Jenkins", "Grafana", "Splunk")),
-    (label: "Frontend & mobile", tags: ("Angular", "React", "React Native")),
-    (label: (en: "AI & accessibility", it: "AI e accessibilità"), tags: (en: ("MCP", "AI agents", "Claude Code", "WCAG 2.2"), it: ("MCP", "Agenti AI", "Claude Code", "WCAG 2.2"))),
-    (title: (en: "Also used", it: "Usati anche"), note: "C/C++, Go, Rust, Kotlin, C#, .NET, F#, Elixir, Solidity, Flutter, GCP, Redis, Datadog"),
+    (label: (en: "At work", it: "Al lavoro"), tags: ("Java 8–21", "Spring Boot 2–4", "Angular", "Oracle SQL", "Kubernetes", "Docker", "Jenkins", "AWS", "Grafana", "Splunk", "Instana")),
+    (label: (en: "AI", it: "AI"), tags: (en: ("AI agents", "MCP", "LangGraph", "Claude Code"), it: ("Agenti AI", "MCP", "LangGraph", "Claude Code"))),
+    (label: (en: "Projects and study", it: "Progetti e studio"), tags: ("Python", "TypeScript", "React Native", "FastAPI", "PostgreSQL", "MongoDB", "Neo4j", "Solidity")),
+    (label: (en: "Theory", it: "Teoria"), tags: (en: ("Computability", "Automata", "Type theory", "Model checking"), it: ("Computabilità", "Automi", "Teoria dei tipi", "Model checking"))),
+    (label: (en: "Accessibility", it: "Accessibilità"), tags: ("WCAG 2.2", "VoiceOver", "TalkBack")),
+    (title: (en: "Also used", it: "Usati anche"), note: "C/C++, C#, F#, Go, Rust, Kotlin, Elixir, Agda, React, Flutter, Redis, GCP, Datadog"),
   ),
 )
 
@@ -290,9 +275,7 @@
     (title: "Trusted Tester, Section 508", note: (en: "US Homeland Security, certificate due January 2027", it: "US Homeland Security, certificato in arrivo a gennaio 2027")),
     (title: "Accessible Technology Design", note: "AccessibleEU"),
     (title: "Neo4j Certified Professional"),
-    (title: "MongoDB Java Developer Path"),
-    (title: "Introduction to Kubernetes", note: (en: "Linux Foundation course, LFS158", it: "Corso Linux Foundation, LFS158")),
-    (label: (en: "Badges and courses", it: "Badge e corsi"), tags: ("Claude Code Partner", "MCP", "LangChain", "LangGraph", "Reactive Architecture", "Datadog Kubernetes", "Fortinet NSE 1–2", "Cisco Ethical Hacker")),
+    (label: (en: "Badges and courses", it: "Badge e corsi"), tags: ("Claude Code Partner", "LangChain", "MongoDB Java", "Kubernetes LFS158", "Reactive Architecture", "Fortinet NSE 1–2", "Cisco Ethical Hacker")),
   ),
 )
 
