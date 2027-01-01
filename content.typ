@@ -276,7 +276,7 @@
   title: (en: "Certifications", it: "Certificazioni"),
   items: (
     (title: "Claude Certified Developer, Professional", note: "Anthropic"),
-    (title: "Trusted Tester, Section 508", note: (en: "US Homeland Security, certificate due January 2027", it: "US Homeland Security, certificato in arrivo a gennaio 2027")),
+    (title: "DHS Certified Trusted Tester", note: (en: "Section 508, web. US Homeland Security", it: "Section 508, web. US Homeland Security")),
     (title: "Accessible Technology Design", note: "AccessibleEU"),
     (title: "Neo4j Certified Professional"),
     (label: (en: "Badges and courses", it: "Badge e corsi"), tags: ("Claude Code Partner", "LangChain", "MongoDB Java", "Kubernetes LFS158", "Reactive Architecture", "Fortinet NSE 1–2", "Cisco Ethical Hacker")),
